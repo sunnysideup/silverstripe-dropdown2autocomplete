@@ -8,13 +8,28 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/dropdown2autocomplete/d/monthly)](https://packagist.org/packages/sunnysideup/dropdown2autocomplete)
 
 
-## Documentation
+## TL;DR
 
+### How to use
+This module replaces a bunch of Dropdown-esque fields in Framework:
 
+ - DropdownField
+ - GroupedDropdownField
+ - ListBoxField
+Using the chosen jQuery extension; see: https://github.com/harvesthq/chosen
 
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/dropdown2autocomplete/classes.xhtml)
+```php
+    $field = Dropdown2AutocompleteField::create(/* same __construct variables as DropdownField */);
+
+    // OR 
+    $field = GroupedDropdown2AutocompleteField::create(/* same __construct variables as GroupedDropdownField */);
+
+    // OR
+    $field = Listbox2AutocompleteField::create(/* same __construct variables as ListboxField */)
+
+```
+
+In the chosen demo you can see what will happen.
 
 
 ## Requirements
